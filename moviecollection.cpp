@@ -1,5 +1,5 @@
-#include "MovieCollection.h"
-#include "Utilities.h"
+#include "moviecollection.h"
+#include "utilities.h"
 #include <iostream>
 #include <iomanip>
 

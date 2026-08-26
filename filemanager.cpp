@@ -1,5 +1,5 @@
-#include "FileManager.h"
-#include "Movie.h"
+#include "filemanager.h"
+#include "movie.h"
 #include <fstream>
 #include <sstream>
 

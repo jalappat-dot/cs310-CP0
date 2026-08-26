@@ -2,7 +2,7 @@
 #define FILEMANAGER_H
 
 #include <string>
-#include "MovieCollection.h"
+#include "moviecollection.h"
 
 class FileManager
 {
